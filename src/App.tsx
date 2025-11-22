@@ -3,6 +3,7 @@ import { Canvas } from '@react-three/fiber';
 import { EffectComposer, Bloom, Noise, Vignette } from '@react-three/postprocessing';
 import { AsciiGrid } from './components/AsciiGrid';
 import { OverlayUI } from './components/OverlayUI';
+import { RecorderController } from './components/RecorderController';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
 
           <Suspense fallback={null}>
             <AsciiGrid />
+            <RecorderController />
           </Suspense>
 
           <EffectComposer>
